@@ -138,7 +138,7 @@ export default function DarkAbout() {
         <div className="about-section ak-about-1">
           <div className="about-text-section ak-reveal-right">
             <div className="ak-section-heading">
-              <div className="ak-section-subtitle">Roots & Traditions</div>
+              <div className="ak-section-subtitle">BEYOND BUSINESS</div>
               <h2 className="ak-section-title">
                 {aboutData ? aboutData.title : (
                   <>
@@ -187,13 +187,13 @@ export default function DarkAbout() {
       </section>
 
       {/* Section 2: Meet Our Founders (Commented out for future use) */}
-      {/* {founders && founders.length > 0 && (
+      {founders && founders.length > 0 && (
         <section className="ak-founders-section ak-reveal-scale">
           <div className="ak-height-150"></div>
           <div className="container">
             <div className="ak-section-heading" style={{ textAlign: 'center' }}>
-              <div className="ak-section-subtitle">OUR LEADERSHIP</div>
-              <h2 className="ak-section-title">Meet Our Founders</h2>
+              <div className="ak-section-subtitle">FOUNDER'S DESK</div>
+              <h2 className="ak-section-title">A NOTE FROM OUR FOUNDERS</h2>
               <img src={`${import.meta.env.BASE_URL}images/patterns/lotus-divider.svg`} alt="Lotus Divider" className="ak-lotus-divider" style={{ marginTop: '14px', width: '60px', opacity: 0.6, margin: '14px auto 0' }} />
             </div>
             <div className="ak-height-50"></div>
@@ -235,7 +235,7 @@ export default function DarkAbout() {
             </div>
           </div>
         </section>
-      )} */}
+      )}
 
       {/* <div className="ak-height-150"></div> */}
 
